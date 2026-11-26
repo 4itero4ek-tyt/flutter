@@ -1,22 +1,22 @@
+// This is a basic Flutter widget test.
+//
+// To perform an interaction with a widget in your test, use the WidgetTester
+// utility in the flutter_test package. For example, you can send tap and scroll
+// gestures. You can also use WidgetTester to find child widgets in the widget
+// tree, read text, and verify that the values of widget properties are correct.
+
 import 'package:flutter_test/flutter_test.dart';
-import 'package:pr1/main.dart';
+import 'package:quote_explorer/main.dart';
 
 void main() {
-  testWidgets('четыре макета', (WidgetTester tester) async {
-    await tester.pumpWidget(const MyApp());
+  setUp(configureDependencies);
+  tearDown(() async => getIt.reset());
 
-    expect(find.text('medinow'), findsOneWidget);
+  testWidgets('shows the quote explorer screen', (tester) async {
+    await tester.pumpWidget(const QuoteExplorerApp());
 
-    await tester.tap(find.text('Meditate'));
-    await tester.pumpAndSettle();
-    expect(find.text('A Song of Moon'), findsOneWidget);
-
-    await tester.tap(find.text('Wallet'));
-    await tester.pumpAndSettle();
-    expect(find.text('My E-Wallet'), findsOneWidget);
-
-    await tester.tap(find.text('Organizer'));
-    await tester.pumpAndSettle();
-    expect(find.text('Albert Flores'), findsOneWidget);
+    expect(find.text('Цитаты'), findsOneWidget);
+    expect(find.text('Новая мысль — новый взгляд'), findsOneWidget);
+    expect(find.text('Получить цитату'), findsOneWidget);
   });
 }

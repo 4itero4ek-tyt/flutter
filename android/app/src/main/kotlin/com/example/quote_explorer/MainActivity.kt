@@ -1,4 +1,4 @@
-package com.example.pr1
+package com.example.quote_explorer
 
 import io.flutter.embedding.android.FlutterActivity
 

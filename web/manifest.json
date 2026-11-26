@@ -1,6 +1,6 @@
 {
-    "name": "pr1",
-    "short_name": "pr1",
+    "name": "quote_explorer",
+    "short_name": "quote_explorer",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

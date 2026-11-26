@@ -1,17 +1,13 @@
-# pr1
+# Quote Explorer
 
-A new Flutter project.
+Flutter-приложение получает случайные цитаты через [API Ninjas](https://api-ninjas.com/api/quotes).
 
-## Getting Started
+Запустите приложение, чтобы загружать случайные цитаты, добавлять их в избранное или копировать. API-ключ уже задан в `lib/api_ninjas.dart`; его можно заменить через значок ключа.
 
-This project is a starting point for a Flutter application.
+Приложение использует бесплатный запрос без параметров: API Ninjas ограничивает фильтрацию по категории платным тарифом.
 
-A few resources to get you started if this is your first Flutter project:
+Скриншоты интерфейса находятся в `screenshots/`. Их можно пересоздать командой `flutter test test/demo_screenshots_test.dart`.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Ключ встроен в исходный код и будет виден всем, у кого есть доступ к репозиторию или собранному приложению. Перед публикацией замените его на конфигурацию, не попадающую в репозиторий. В debug-режиме сетевые запросы выводятся через `pretty_dio_logger`; заголовки запросов в лог не включены.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-# flutter
+Зависимости приложения управляются через GetIt. Запуск и тесты выполняются командами `flutter run` и `flutter test`.
